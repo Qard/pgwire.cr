@@ -1,0 +1,12 @@
+name: pgwire
+version: 0.1.0
+
+authors:
+  - Stephen Belanger
+
+description: |
+  Zero-dependency, general-purpose PostgreSQL Wire Protocol v3.0 server and
+  client implementation for Crystal.
+
+crystal: '>= 1.22.0'
+license: MIT

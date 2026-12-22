@@ -1,0 +1,14 @@
+/lib/
+/bin/
+/.shards/
+/docs/
+*.dwarf
+*.dSYM
+*.o
+*.a
+*.dylib
+*.so
+.DS_Store
+
+/shard.lock
+interop/go/pgx_validator
